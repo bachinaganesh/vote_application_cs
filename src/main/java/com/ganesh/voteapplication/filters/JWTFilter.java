@@ -28,8 +28,7 @@ public class JWTFilter extends OncePerRequestFilter {
 
     private final JWTAuth jwtAuth;
     private final UserDetailsServiceImpl userDetailsService;
-    @Autowired
-    private HandlerExceptionResolver handlerExceptionResolver;
+    private final HandlerExceptionResolver handlerExceptionResolver;
 
     @Override
     protected void doFilterInternal(HttpServletRequest request, HttpServletResponse response, FilterChain filterChain) throws ServletException, IOException {
